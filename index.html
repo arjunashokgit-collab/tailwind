@@ -1,0 +1,188 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YogaBudha - Simple Yoga Studio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+<body class="bg-gray-100">
+
+    <!-- Simple Navigation -->
+    <nav class="bg-white shadow-md p-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-600">YogaBudha</h1>
+            <div class="space-x-6">
+                <a href="#home" class="text-gray-700 hover:text-blue-600">Home</a>
+                <a href="#about" class="text-gray-700 hover:text-blue-600">About</a>
+                <a href="#classes" class="text-gray-700 hover:text-blue-600">Classes</a>
+                <a href="#contact" class="text-gray-700 hover:text-blue-600">Contact</a>
+                <a href="#booking" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Book Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-cover bg-center py-20 text-white" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+        <div class="bg-black bg-opacity-50 py-20">
+            <div class="max-w-6xl mx-auto text-center px-4">
+                <h1 class="text-4xl font-bold mb-4">Welcome to YogaBudha</h1>
+                <p class="text-xl mb-8">Find peace and wellness through yoga</p>
+                <a href="#booking" class="bg-blue-600 text-white px-6 py-3 rounded font-semibold hover:bg-blue-700">
+                    Start Your Journey
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">About Us</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-4">Why Choose YogaBudha?</h3>
+                    <p class="text-gray-600 mb-6">We offer peaceful yoga classes for all skill levels. Our experienced instructors will guide you on your wellness journey.</p>
+                    <ul class="space-y-2">
+                        <li class="text-gray-600">✓ Expert instructors</li>
+                        <li class="text-gray-600">✓ All skill levels welcome</li>
+                        <li class="text-gray-600">✓ Peaceful environment</li>
+                        <li class="text-gray-600">✓ Affordable prices</li>
+                    </ul>
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=500&h=400&fit=crop" alt="Yoga class" class="rounded-lg w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classes Section -->
+    <section id="classes" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Our Classes</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Class 1 -->
+                <div class="border rounded-lg p-6 text-center">
+                    <h3 class="text-xl font-semibold mb-4">Beginner Yoga</h3>
+                    <p class="text-gray-600 mb-4">Perfect for those new to yoga. Gentle poses and breathing exercises.</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">$2000</p>
+                    <p class="text-gray-500">60 minutes</p>
+                </div>
+                
+                <!-- Class 2 -->
+                <div class="border rounded-lg p-6 text-center">
+                    <h3 class="text-xl font-semibold mb-4">Flow Yoga</h3>
+                    <p class="text-gray-600 mb-4">Dynamic movements linking breath with poses for strength and flexibility.</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">$2500</p>
+                    <p class="text-gray-500">75 minutes</p>
+                </div>
+                
+                <!-- Class 3 -->
+                <div class="border rounded-lg p-6 text-center">
+                    <h3 class="text-xl font-semibold mb-4">Relaxation Yoga</h3>
+                    <p class="text-gray-600 mb-4">Slow, meditative practice focused on relaxation and flexibility.</p>
+                    <p class="text-2xl font-bold text-blue-600 mb-4">$2200</p>
+                    <p class="text-gray-500">90 minutes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-16 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Book Your Class</h2>
+            <div class="bg-white rounded-lg p-8 max-w-2xl mx-auto">
+                <form>
+                    <div class="grid md:grid-cols-2 gap-4 mb-4">
+                        <div>
+                            <label class="block text-gray-700 mb-2">First Name</label>
+                            <input type="text" class="w-full p-3 border rounded focus:outline-none focus:border-blue-600">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2">Last Name</label>
+                            <input type="text" class="w-full p-3 border rounded focus:outline-none focus:border-blue-600">
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <label class="block text-gray-700 mb-2">Email</label>
+                        <input type="email" class="w-full p-3 border rounded focus:outline-none focus:border-blue-600">
+                    </div>
+                    
+                    <div class="mb-4">
+                        <label class="block text-gray-700 mb-2">Phone</label>
+                        <input type="tel" class="w-full p-3 border rounded focus:outline-none focus:border-blue-600">
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-4 mb-4">
+                        <div>
+                            <label class="block text-gray-700 mb-2">Class Type</label>
+                            <select class="w-full p-3 border rounded focus:outline-none focus:border-blue-600">
+                                <option>Select a class</option>
+                                <option>Beginner Yoga - $2000</option>
+                                <option>Flow Yoga - $2500</option>
+                                <option>Relaxation Yoga - $2200</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2">Preferred Date</label>
+                            <input type="date" class="w-full p-3 border rounded focus:outline-none focus:border-blue-600">
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label class="block text-gray-700 mb-2">Message (Optional)</label>
+                        <textarea rows="4" class="w-full p-3 border rounded focus:outline-none focus:border-blue-600" placeholder="Any special requirements or questions..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-blue-600 text-white p-3 rounded font-semibold hover:bg-blue-700">
+                        Book My Class
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Contact Us</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-semibold mb-6">Get in Touch</h3>
+                    <div class="space-y-4">
+                        <p class="text-gray-600">📍 Ernakulum, Edapally</p>
+                        <p class="text-gray-600">📞 +91 98765 43210</p>
+                        <p class="text-gray-600">✉️ info@yogabudha.com</p>
+                        <p class="text-gray-600">🕒 Mon-Fri: 6AM - 9PM</p>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-6">Send Message</h3>
+                    <form class="space-y-4">
+                        <input type="text" placeholder="Your Name" class="w-full p-3 border rounded focus:outline-none focus:border-blue-600">
+                        <input type="email" placeholder="Your Email" class="w-full p-3 border rounded focus:outline-none focus:border-blue-600">
+                        <textarea rows="4" placeholder="Your Message" class="w-full p-3 border rounded focus:outline-none focus:border-blue-600"></textarea>
+                        <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded hover:bg-blue-700">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simple Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h3 class="text-xl font-semibold mb-4">YogaBudha</h3>
+            <p class="text-gray-400 mb-4">Your journey to wellness starts here.</p>
+            <p class="text-gray-400">&copy; 2025 YogaBudha. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
